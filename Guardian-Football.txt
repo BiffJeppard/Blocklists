@@ -1,0 +1,33 @@
+! Guardian women’s-football filter (AdGuard for iOS)
+! Heading and label detection (needs Advanced protection)
+
+www.theguardian.com#?#h2:contains(/\b(?:WSL|NWSL|Women(?:'s|’s|s)? (?:football|soccer|Super League|Champions League|World Cup|Euros?|transfer window)|National Women(?:'s|’s) Soccer League|Moving the Goalposts)\b/i):xpath(ancestor::div[descendant::img][1])
+www.theguardian.com#?#h3:contains(/\b(?:WSL|NWSL|Women(?:'s|’s|s)? (?:football|soccer|Super League|Champions League|World Cup|Euros?|transfer window)|National Women(?:'s|’s) Soccer League|Moving the Goalposts)\b/i):xpath(ancestor::div[descendant::img][1])
+www.theguardian.com#?#h4:contains(/\b(?:WSL|NWSL|Women(?:'s|’s|s)? (?:football|soccer|Super League|Champions League|World Cup|Euros?|transfer window)|National Women(?:'s|’s) Soccer League|Moving the Goalposts)\b/i):xpath(ancestor::div[descendant::img][1])
+
+! Women’s club-name detection (needs Advanced protection)
+
+www.theguardian.com#?#h2:contains(/\b(?:(?:Arsenal|Aston Villa|Birmingham City|Brighton(?: and Hove Albion)?|Bristol City|Charlton Athletic|Chelsea|Crystal Palace|Everton|Liverpool|Manchester City|Manchester United|Notts County|Reading|Sunderland|Tottenham|Spurs|West Ham(?: United)?|Yeovil Town|Barcelona) (?:Women|Ladies)|London City Lionesses|Doncaster Rovers? Belles)\b/i):xpath(ancestor::div[descendant::img][1])
+www.theguardian.com#?#h3:contains(/\b(?:(?:Arsenal|Aston Villa|Birmingham City|Brighton(?: and Hove Albion)?|Bristol City|Charlton Athletic|Chelsea|Crystal Palace|Everton|Liverpool|Manchester City|Manchester United|Notts County|Reading|Sunderland|Tottenham|Spurs|West Ham(?: United)?|Yeovil Town|Barcelona) (?:Women|Ladies)|London City Lionesses|Doncaster Rovers? Belles)\b/i):xpath(ancestor::div[descendant::img][1])
+www.theguardian.com#?#h4:contains(/\b(?:(?:Arsenal|Aston Villa|Birmingham City|Brighton(?: and Hove Albion)?|Bristol City|Charlton Athletic|Chelsea|Crystal Palace|Everton|Liverpool|Manchester City|Manchester United|Notts County|Reading|Sunderland|Tottenham|Spurs|West Ham(?: United)?|Yeovil Town|Barcelona) (?:Women|Ladies)|London City Lionesses|Doncaster Rovers? Belles)\b/i):xpath(ancestor::div[descendant::img][1])
+
+! URL detection (plain CSS, works without Advanced protection)
+
+www.theguardian.com##*:has(> * > * > a[href*="/football/womensfootball"])
+www.theguardian.com##*:has(> * > * > a[href*="womens-football"])
+www.theguardian.com##*:has(> * > * > a[href*="women-football"])
+www.theguardian.com##*:has(> * > * > a[href*="womens-soccer"])
+www.theguardian.com##*:has(> * > * > a[href*="women-soccer"])
+www.theguardian.com##*:has(> * > * > a[href*="womens-super-league"])
+www.theguardian.com##*:has(> * > * > a[href*="women-super-league"])
+www.theguardian.com##*:has(> * > * > a[href*="-wsl-"])
+www.theguardian.com##*:has(> * > * > a[href*="-nwsl"])
+www.theguardian.com##*:has(> * > * > a[href*="/nwsl"])
+www.theguardian.com##*:has(> * > * > a[href*="moving-the-goalposts"])
+www.theguardian.com##*:has(> * > * > a[href*="womens-champions-league"])
+www.theguardian.com##*:has(> * > * > a[href*="women-champions-league"])
+www.theguardian.com##*:has(> * > * > a[href*="womens-world-cup"])
+www.theguardian.com##*:has(> * > * > a[href*="women-world-cup"])
+www.theguardian.com##*:has(> * > * > a[href*="womens-euro"])
+www.theguardian.com##*:has(> * > * > a[href*="women-euro"])
+www.theguardian.com##*:has(> * > * > a[href*="womens-transfer-window"])
