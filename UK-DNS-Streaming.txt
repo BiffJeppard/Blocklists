@@ -1,5 +1,5 @@
 [Adblock Plus]
-! Title: UK Streaming Blocklist (Lite)
+! Title: UK Streaming Blocklist
 !
 ! ========================================
 ! ITVX
