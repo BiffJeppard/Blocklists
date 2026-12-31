@@ -1,0 +1,24 @@
+[Adblock Plus]
+! Title: UK Streaming Blocklist (Lite)
+!
+! ========================================
+! ITVX
+! ========================================
+!
+||tom.itv.com
+||cpt.itv.com
+||ar.prd.content.itv.com
+!
+! ========================================
+! Channel 4
+! ========================================
+!
+||cdn.ss.anno.channel4.com
+||cdn.http.anno.channel4.com
+!
+! ========================================
+! Channel 5
+! ========================================
+!
+||c5firetv.2cnt.net
+||c5ads.ott.skymedia.co.uk
